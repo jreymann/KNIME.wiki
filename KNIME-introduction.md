@@ -6,3 +6,9 @@ Due to the possibility to create workflows, KNIME is suitable for data pipelines
 
 ## Installation
 
+Download the KNIME Analytics Platform installer from (http://www.knime.org/downloads/overview). → DO NOT download the ‘+ all free extensions…’ version!
+1.	Execute the KNIME download file
+
+2.	Start KNIME
+You will be asked about the ‘workspace directory’ (this is the folder, where your workflows will be saved by default). Choose a directory and enable ’Use this as the default and do not ask again’.
+3.	Go to [File → Preferences → Install/Update → Available Software Sites]. Enable the software sites as depicted below:
